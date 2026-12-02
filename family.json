@@ -74,7 +74,9 @@
       "active": true,
       "comingSoon": false,
       "order": 5,
-      "_note": "2026-11-18 프로덕션 제출 → 2026-11-19 스토어 출시 확인, 바로 active=true·comingSoon=false. order 5(K운복은 개발 안 함 → 99로 밀림). 🔴 예약 id가 아니므로 다른 앱에서는 카드 노출·스토어 이동만 된다(K달인과 같다). 🔴 ads 등 최상위 비상 레버 키는 두지 않는다 — K줄달음 광고 레버는 이 블록의 ads 키(앱이 자기 블록만 읽는다)."
+      "_note": "2026-11-18 프로덕션 제출 → 2026-11-19 스토어 출시 확인, 바로 active=true·comingSoon=false. order 5(K운복은 개발 안 함 → 99로 밀림). 🔴 예약 id가 아니므로 다른 앱에서는 카드 노출·스토어 이동만 된다(K달인과 같다). 🔴 ads 등 최상위 비상 레버 키는 두지 않는다 — K줄달음 광고 레버는 이 블록의 ads 키(앱이 자기 블록만 읽는다). 2026-12-02 시작하기 글 발행 → guideUrl(1.1부터 정보 화면 «📝 K줄달음 사용법 글» 버튼). 같은 날 기본 영상 → videoUrl(«📺 K줄달음 사용법 영상» 버튼).",
+      "guideUrl": "https://blog.naver.com/kitwlsh/224500951093",
+      "videoUrl": "https://www.youtube.com/watch?v=BjXhm29tHVY"
     }
   ],
   "_reservedQueriesPackages": [
